@@ -27,7 +27,7 @@
 
 ## 🧬 ABOUT ME
 
-
+🧬 ABOUT ME
 ╭──────────────────────────────────────────────────────────────╮
 │                         PLAYER PROFILE                       │
 ├──────────────────────────────────────────────────────────────┤
@@ -39,14 +39,13 @@
 │  🏥 Interest      → Healthcare + Artificial Intelligence     │
 │  🎮 Side Quest    → Gaming + Game Development                │
 │  🏆 Team          → Xynapse                                  │
-│  ⚡ Experience    → 10+ Hackathons                           │
-│                                                               │
+│  ⚡ Experience     → 10+ Hackathons                           │
+│                                                              │
 ╰──────────────────────────────────────────────────────────────╯
----
 
-I'm a **second-year B.Tech Computer Science (AI/ML) student at GLA University, Mathura**, building things at the intersection of **Artificial Intelligence, web development, software logic, and real-world problem solving**.
+I'm a second-year B.Tech Computer Science (AI/ML) student at GLA University, Mathura, building things at the intersection of Artificial Intelligence, web development, software logic, and real-world problem solving.
 
-I learn primarily by **building actual products** — especially during hackathons where an idea has to become a working prototype under a deadline.
+I learn primarily by building actual products — especially during hackathons where an idea has to become a working prototype under a deadline.
 
 ### 🚀 Currently Exploring
 
