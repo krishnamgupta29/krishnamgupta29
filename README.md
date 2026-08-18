@@ -40,8 +40,9 @@
 │  🎮 Side Quest    → Gaming + Game Development                │
 │  🏆 Team          → Xynapse                                  │
 │  ⚡ Experience    → 10+ Hackathons                           │
-│                                                              │
+│                                                               │
 ╰──────────────────────────────────────────────────────────────╯
+---
 
 I'm a **second-year B.Tech Computer Science (AI/ML) student at GLA University, Mathura**, building things at the intersection of **Artificial Intelligence, web development, software logic, and real-world problem solving**.
 
