@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/github/stars/krishnamgupta29?label=STARS&style=for-the-badge&color=f59e0b&logo=github"/>
 </p>
 
----
+```text
 
 ## 🧬 ABOUT ME
 
@@ -42,6 +42,7 @@
 │  ⚡ Experience     → 10+ Hackathons                           │
 │                                                              │
 ╰──────────────────────────────────────────────────────────────╯
+```
 
 I'm a second-year B.Tech Computer Science (AI/ML) student at GLA University, Mathura, building things at the intersection of Artificial Intelligence, web development, software logic, and real-world problem solving.
 
